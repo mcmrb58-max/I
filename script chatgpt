@@ -1,0 +1,24 @@
+-- =========================
+-- PHẦN CHỈNH SỬA
+-- =========================
+local TAB_NAME = "🔥MCM HUB V1🔥"
+local TEXT_NOI_DUNG = "😎"
+
+-- =========================
+-- TẠO GUI
+-- =========================
+local ScreenGui = Instance.new("ScreenGui")
+local MainFrame = Instance.new("Frame")
+local Title = Instance.new("TextLabel")
+local ShowButton = Instance.new("TextButton")
+local Content = Instance.new("TextLabel")
+
+ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+MainFrame.Parent = ScreenGui
+MainFrame.Size = UDim2.new(0, 300, 0, 200)
+MainFrame.Position = UDim2.new(0.5, -150, 0.5, -100)
+MainFrame.BackgroundColor3 = Color3.fromRGB(30,30,30)
+MainFrame.Visible = true
+MainFrame.Active = true
+MainFrame.Draggable = true
